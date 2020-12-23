@@ -16,6 +16,12 @@ agvtool new-marketing-version 1.3.1
 
 * Push the changes to the cocopaods repo ([guide](https://guides.cocoapods.org/making/making-a-cocoapod.html))
 
+You might need to register your session first:
+```
+pod trunk register orta@cocoapods.org 'Orta Therox'
+```
+
+Then you can push the podspec:
 ```
 pod trunk push WalletConnectSwift.podspec --allow-warnings
 ```
